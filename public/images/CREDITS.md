@@ -42,3 +42,10 @@ All photos are CC0 or public domain, found through Openverse.
 | home/slide-2.jpg | Container-Terminal Bremerhaven | https://commons.wikimedia.org/wiki/File:Container-Terminal_Bremerhaven.jpg | Public domain |
 | home/slide-3.jpg | Aerial photograph of the Port of Miami Container Port | https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_the_Port_of_Miami_Container_Port.jpg | Public domain |
 | home/slide-4.jpg | Aahus port container terminal | https://commons.wikimedia.org/wiki/File:Aahus_port_container_terminal.JPG | CC0 |
+| services/rail-freight.jpg | JRF EH200-17 | https://commons.wikimedia.org/w/index.php?curid=147371160 | cc0 |
+| services/rail-freight-2.jpg | JRF EF510-301 Nippo-main-Line | https://commons.wikimedia.org/w/index.php?curid=146988732 | cc0 |
+| services/fulfilment.jpg | U.S. Department of Agriculture (USDA) | https://www.rawpixel.com/image/3306973/free-photo-image-factory-worker-covid-work | cc0 |
+| solutions/automotive.jpg | General Motors, assembly line Linden | https://www.rawpixel.com/image/6320959/general-motors-assembly-line-linden-new-jersey | cc0 |
+| solutions/food.jpg | 20150911-DM-LSC-3009.JPG | https://www.flickr.com/photos/41284017@N08/21138085650 | pdm |
+| insights/last-mile.jpg | Delivery truck parked center road | https://www.rawpixel.com/image/3300275/free-photo-image-street-alloy-wheel-asphalt | cc0 |
+| insights/rail-or-road.jpg | Trains seem be coming going | https://www.rawpixel.com/image/8043978/photo-image-cloud-sky-road | cc0 |
