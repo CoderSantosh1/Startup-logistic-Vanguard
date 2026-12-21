@@ -15,7 +15,6 @@ export default function About() {
         <Reveal>
           <p className="label mb-3">About us</p>
           <h2 className="text-4xl font-extrabold leading-none md:text-6xl">We move cargo like it is our own.</h2>
-          <p className="mt-5 max-w-lg text-lg text-steel">A freight team with its own customs desk, warehouses and tracking tools. You get one plan for the whole journey.</p>
           <ul className="mt-8 grid gap-px border-2 border-harbor bg-harbor sm:grid-cols-3">
             {[["ship", "Sea, air, rail, road"], ["stamp", "In-house customs"], ["box", "Own warehouses"]].map(([i, t]) => (
               <li key={t} className="group flex items-center gap-3 bg-snow p-4 transition hover:bg-signal"><Icon name={i} className="size-7 shrink-0 text-flame group-hover:text-harbor" /><span className="text-sm font-bold">{t}</span></li>

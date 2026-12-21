@@ -18,7 +18,7 @@ export default function Why() {
                 <span aria-hidden="true" className="absolute right-3 top-0 font-display text-8xl font-extrabold text-snow/5 transition group-hover:text-signal/20">{i + 1}</span>
                 <Icon name={r.icon} className="size-10 text-signal transition group-hover:-translate-y-1" />
                 <h3 className="mt-8 text-2xl font-bold leading-tight">{r.title}</h3>
-                <p className="mt-3 text-sm text-snow/70">{r.text}</p>
+                
                 <span aria-hidden="true" className="absolute bottom-0 left-0 h-1 w-0 bg-signal transition-all duration-500 group-hover:w-full" />
               </li>
             </Reveal>

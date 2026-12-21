@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Photo from "@/components/Photo";
-import { PageHero, Section, Heading } from "@/components/ui";
+import { PageHero, Section, Heading, Banner } from "@/components/ui";
 import { Reveal } from "@/components/Motion";
 import { jobs } from "@/lib/data";
 
@@ -19,5 +19,6 @@ export default function Careers() {
         ))}
       </ul>
     </Section>
+    <Banner img="about/team" title="Come build it with us." action={["/contact", "Apply"]} />
   </>);
 }

@@ -2,7 +2,7 @@ import Link from "next/link";
 import Photo from "@/components/Photo";
 import Icon from "@/components/Icon";
 import Comparer from "@/components/Comparer";
-import { PageHero, Section, Heading, Cta } from "@/components/ui";
+import { PageHero, Section, Heading, Cta, Banner } from "@/components/ui";
 import { Reveal } from "@/components/Motion";
 import { services } from "@/lib/data";
 
@@ -22,6 +22,7 @@ export default function Services() {
         ))}
       </div>
     </Section>
+    <Banner img="home/slide-3" title="Sea, sky, rail and road." action={["/quote", "Get a quote"]} />
     <Section><Heading label="Compare" title="Speed, cost and carbon at a glance" /><Comparer /></Section>
     <Cta />
   </>);

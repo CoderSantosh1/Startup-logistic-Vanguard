@@ -1,7 +1,7 @@
 import Carbon from "@/components/Carbon";
 import Photo from "@/components/Photo";
 import Icon from "@/components/Icon";
-import { PageHero, Section, Heading, Cta } from "@/components/ui";
+import { PageHero, Section, Heading, Cta, Banner } from "@/components/ui";
 import { Reveal } from "@/components/Motion";
 
 export const metadata = { title: "Sustainability" };

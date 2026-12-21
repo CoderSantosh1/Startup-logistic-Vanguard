@@ -1,5 +1,6 @@
 import Icon from "@/components/Icon";
-import { PageHero, Section, Heading, Cta } from "@/components/ui";
+import { PageHero, Section, Heading, Cta, PhotoRail } from "@/components/ui";
+import { railImgs } from "@/lib/data";
 import { Reveal } from "@/components/Motion";
 import { partners } from "@/lib/data";
 
@@ -17,6 +18,7 @@ export default function Partners() {
         ))}
       </div>
     </Section>
+    <PhotoRail imgs={railImgs} />
     <Cta title="Run a carrier or brokerage?" text="Tell us about your network." />
   </>);
 }

@@ -139,3 +139,30 @@ export function Steps({ steps }: { steps: string[] }) {
     </ol>
   );
 }
+
+// Full-width photo band with one short line. Use it to break up pages with a picture instead of text.
+export function Banner({ img, title, tall = false, action }: { img: string; title?: string; tall?: boolean; action?: [string, string] }) {
+  return (
+    <section className={`relative flex items-end overflow-hidden bg-harbor text-snow ${tall ? "min-h-[34rem]" : "min-h-[22rem]"}`}>
+      <Photo src={img} alt="" className="absolute inset-0" img="par" sizes="100vw" />
+      <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-harbor/80 via-harbor/20 to-transparent" />
+      {title && (
+        <div className="wrap relative flex items-end justify-between gap-6 pb-8">
+          <Reveal fx="left"><p className="max-w-xl font-display text-3xl font-extrabold leading-none md:text-5xl">{title}</p></Reveal>
+          {action && <Link href={action[0]} className="btn btn-fill hidden sm:inline-flex">{action[1]} <Icon name="arrow" className="size-4" /></Link>}
+        </div>
+      )}
+    </section>
+  );
+}
+
+// A row of photos that slides sideways without stopping.
+export function PhotoRail({ imgs }: { imgs: string[] }) {
+  return (
+    <div aria-hidden="true" className="overflow-hidden border-y-2 border-harbor bg-harbor py-2">
+      <div className="marquee flex w-max gap-2">
+        {[...imgs, ...imgs, ...imgs, ...imgs].map((p, i) => <Photo key={i} src={p} alt="" sizes="320px" className="h-44 w-72 shrink-0 md:h-56 md:w-96" img="transition duration-700 hover:scale-110" />)}
+      </div>
+    </div>
+  );
+}

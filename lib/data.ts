@@ -90,12 +90,12 @@ export const partners = [
 ];
 
 export const team = [
-  { role: "Chief executive", area: "Strategy and partners" },
-  { role: "Head of operations", area: "Every shipment, every day" },
-  { role: "Head of customs", area: "Documents and compliance" },
-  { role: "Head of technology", area: "Tracking and tools" },
-  { role: "Head of customer care", area: "Coordinators and support" },
-  { role: "Head of sustainability", area: "Emissions and reporting" },
+  { role: "Chief executive", area: "Strategy and partners", img: "team/strategy-2", pos: "object-center" },
+  { role: "Head of operations", area: "Every shipment, every day", img: "team/operations-2", pos: "object-top" },
+  { role: "Head of customs", area: "Documents and compliance", img: "team/customs-2", pos: "object-top" },
+  { role: "Head of technology", area: "Tracking and tools", img: "team/technology-2", pos: "object-top" },
+  { role: "Head of customer care", area: "Coordinators and support", img: "team/care-2", pos: "object-top" },
+  { role: "Head of sustainability", area: "Emissions and reporting", img: "team/sustainability-2", pos: "object-center" },
 ];
 
 export const jobs = [
@@ -131,3 +131,6 @@ export const menu: MenuItem[] = [
   { label: "Platform", items: [["/technology", "Technology"], ["/tracking", "Tracking"], ["/quote", "Get a quote"], ["/pricing", "Pricing"], ["/network", "Global network"], ["/sustainability", "Sustainability"], ["/why-choose-us", "Why choose us"], ["/testimonials", "Testimonials"]] },
   { label: "Insights", items: [["/insights", "All insights"], ...list("/insights", posts, "title")] },
 ];
+
+// Photos used in the sliding photo rails.
+export const railImgs = ["services/ocean-freight", "services/air-freight", "services/rail-freight", "services/road-transport", "services/warehousing", "services/fulfilment", "services/customs", "home/port"];

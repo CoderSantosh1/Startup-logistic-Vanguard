@@ -1,6 +1,7 @@
 "use client";
 import { useState } from "react";
-import { quotes, partners } from "@/lib/data";
+import { quotes, railImgs } from "@/lib/data";
+import { PhotoRail } from "../ui";
 import Icon from "../Icon";
 
 export default function Testimonials() {
@@ -28,11 +29,7 @@ export default function Testimonials() {
           </figure>
         </div>
       </div>
-      <div aria-hidden="true" className="mt-16 overflow-hidden border-y-2 border-harbor bg-harbor py-3 text-snow">
-        <div className="marquee flex w-max gap-12 whitespace-nowrap font-display text-lg font-bold">
-          {[...partners, ...partners, ...partners, ...partners].map((p, n) => <span key={n} className="flex items-center gap-12">{p.group}<span className="text-signal">/</span></span>)}
-        </div>
-      </div>
+      <div className="mt-16"><PhotoRail imgs={railImgs} /></div>
     </section>
   );
 }

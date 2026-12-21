@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import Photo from "@/components/Photo";
 import Icon from "@/components/Icon";
-import { PageHero, Section, Heading, Cta } from "@/components/ui";
+import { PageHero, Section, Heading, Cta, Banner } from "@/components/ui";
 import { Reveal } from "@/components/Motion";
 import { solutions, services } from "@/lib/data";
 
@@ -29,6 +29,7 @@ export default async function Solution({ params }: { params: Promise<{ slug: str
         {picks.map((p) => <Link key={p.slug} href={`/services/${p.slug}`} className="group border-2 border-harbor bg-snow transition hover:-translate-y-1 hover:shadow-[6px_6px_0_var(--color-signal)]"><Photo src={p.img} alt={p.name} className="aspect-[16/9]" img="transition duration-700 group-hover:scale-110" /><div className="p-5"><h3 className="text-xl font-extrabold">{p.name}</h3><p className="text-sm text-steel">{p.line}</p></div></Link>)}
       </div>
     </Section>
+    <Banner img={picks[0].img2} title={s.line} />
     <Cta title={`Planning ${s.name.toLowerCase()} freight?`} />
   </>);
 }

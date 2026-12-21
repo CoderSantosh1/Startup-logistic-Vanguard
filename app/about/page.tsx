@@ -1,8 +1,8 @@
 import Link from "next/link";
 import Photo from "@/components/Photo";
-import { PageHero, Section, Heading, Cta } from "@/components/ui";
+import { PageHero, Section, Heading, Cta, Banner, PhotoRail } from "@/components/ui";
 import { Reveal, CountUp } from "@/components/Motion";
-import { stats, timeline } from "@/lib/data";
+import { stats, timeline, railImgs } from "@/lib/data";
 
 export const metadata = { title: "About us" };
 const values = [["Say it straight", "If a date will slip, you hear it first."], ["Fix, then explain", "Problems get solved before they get discussed."], ["Own the handover", "Every leg ends with a signature or a photo."]];
@@ -15,6 +15,7 @@ export default function About() {
         {stats.map((s) => <div key={s.label} className="bg-snow p-8"><p className="font-display text-6xl font-extrabold text-flame"><CountUp value={s.value} suffix={s.suffix} /></p><p className="mt-1 font-semibold">{s.label}</p></div>)}
       </div>
     </Section>
+    <Banner img="network/port" title="Two trucks then. 140 countries now." tall />
     <Section tone="snow">
       <Heading label="Our path" title="A short history" />
       <ol className="relative ml-3 border-l-4 border-harbor">
@@ -35,6 +36,7 @@ export default function About() {
         <div><Heading label="People" title="Meet the people behind your cargo" text="Coordinators, brokers, planners and engineers in one team." /><Link href="/team" className="btn btn-fill">Meet the team</Link></div>
       </div>
     </Section>
+    <PhotoRail imgs={railImgs} />
     <Cta />
   </>);
 }

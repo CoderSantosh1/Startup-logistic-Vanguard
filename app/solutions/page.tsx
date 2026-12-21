@@ -1,7 +1,8 @@
 import Link from "next/link";
 import Photo from "@/components/Photo";
 import Icon from "@/components/Icon";
-import { PageHero, Section, Cta } from "@/components/ui";
+import { PageHero, Section, Cta, PhotoRail } from "@/components/ui";
+import { railImgs } from "@/lib/data";
 import { Reveal } from "@/components/Motion";
 import { solutions } from "@/lib/data";
 
@@ -22,6 +23,7 @@ export default function Solutions() {
         ))}
       </div>
     </Section>
+    <PhotoRail imgs={railImgs} />
     <Cta />
   </>);
 }

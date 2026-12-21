@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Photo from "@/components/Photo";
-import { PageHero, Section } from "@/components/ui";
+import { PageHero, Section, PhotoRail } from "@/components/ui";
+import { railImgs } from "@/lib/data";
 import { Reveal } from "@/components/Motion";
 import { posts } from "@/lib/data";
 
@@ -15,5 +16,6 @@ export default function Insights() {
         {rest.map((p, i) => <Reveal key={p.slug} delay={i * 90} fx="zoom"><Link href={`/insights/${p.slug}`} className="group block h-full border-2 border-harbor bg-fog transition hover:-translate-y-1 hover:shadow-[6px_6px_0_var(--color-signal)]"><Photo src={p.img} alt={p.title} className="aspect-[16/10]" img="transition duration-700 group-hover:scale-110" /><div className="p-5"><h2 className="text-xl font-extrabold">{p.title}</h2><p className="mt-2 text-sm text-steel">{p.date}</p></div></Link></Reveal>)}
       </div>
     </Section>
+    <PhotoRail imgs={railImgs} />
   </>);
 }
