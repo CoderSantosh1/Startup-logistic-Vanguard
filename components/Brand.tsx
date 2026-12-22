@@ -7,7 +7,7 @@ export default function Brand({ light = false }: { light?: boolean }) {
   const [first, ...rest] = brand.name.toUpperCase().split(" ");
   return (
     <span className="brand flex items-center gap-3">
-      <span className={light ? "rounded-md bg-snow p-1" : ""}><Logo className="size-11 sm:size-12" /></span>
+      <span className={light ? "rounded-full bg-snow p-0.5" : ""}><Logo className="size-12 sm:size-14" /></span>
       <span aria-hidden="true" className={`border-l-2 pl-3 ${light ? "border-snow/25" : "border-harbor/15"}`}>
         <span className="flex font-display text-[1.35rem] font-extrabold leading-none tracking-[.04em] sm:text-[1.65rem]">
           {[...first].map((c, i) => <span key={i} className="brand-letter" style={{ animationDelay: `${i * 60}ms`, transitionDelay: `${i * 30}ms` }}>{c}</span>)}
