@@ -2,7 +2,7 @@
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import Logo from "./Logo";
+import Brand from "./Brand";
 import { menu, brand, type MenuItem } from "@/lib/data";
 
 export default function Header() {
@@ -35,7 +35,7 @@ export default function Header() {
       </div>
       <div className="relative border-b-2 border-harbor bg-snow">
         <div className="wrap flex h-[4.5rem] items-center justify-between">
-          <Link href="/" aria-label={`${brand.name} home`} className="shrink-0"><Logo className="size-12" /></Link>
+          <Link href="/" aria-label={`${brand.name} home`} className="shrink-0"><Brand /></Link>
           <nav aria-label="Main" className="hidden items-center gap-1 lg:flex">
             {menu.map((item) => item.href ? (
               <Link key={item.label} href={item.href} aria-current={path === item.href ? "page" : undefined} className={`px-4 py-2 text-sm font-bold ${active(item) ? "text-flame" : "hover:text-flame"}`}>{item.label}</Link>

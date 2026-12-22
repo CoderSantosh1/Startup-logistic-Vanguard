@@ -1,5 +1,5 @@
 import Link from "next/link";
-import Logo from "./Logo";
+import Brand from "./Brand";
 import Icon from "./Icon";
 import { brand, menu } from "@/lib/data";
 
@@ -24,7 +24,7 @@ export default function Footer() {
       </div>
       <div className="wrap grid gap-10 py-14 md:grid-cols-[1.2fr_repeat(4,1fr)]">
         <div>
-          <div className="flex items-center gap-3"><span className="rounded-md bg-snow p-1"><Logo className="size-11" /></span><span className="font-display text-lg font-extrabold leading-tight">{brand.name}</span></div>
+          <Link href="/" aria-label={`${brand.name} home`} className="inline-block"><Brand light /></Link>
           <p className="mt-4 max-w-xs text-sm text-snow/70">Freight, customs and warehousing, planned around your dates.</p>
           <p className="mt-4 text-sm text-snow/70">{brand.email}<br />{brand.phone}</p>
         </div>

@@ -119,3 +119,8 @@ a:hover .logo { transform: rotate(-6deg) scale(1.08); }
 .ping { animation: ping 2s ease-out infinite; }
 @keyframes route { from { offset-distance: 0%; } to { offset-distance: 100%; } }
 .route-dot { offset-path: path("M40 360 C 160 60, 420 20, 560 130"); offset-rotate: auto 45deg; animation: route 7s ease-in-out infinite; }
+
+/* brand name beside the logo */
+.brand-letter { display: inline-block; animation: letter .6s cubic-bezier(.2,.9,.3,1.2) both; transition: translate .25s ease, color .25s ease; }
+.brand-rule { transform-origin: left; animation: line-grow .8s .5s ease both; }
+a:hover .brand-letter { translate: 0 -3px; color: var(--color-flame); }
