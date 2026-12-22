@@ -8,7 +8,7 @@ export default function Carbon() {
   const [t, setT] = useState(10);
   const [km, setKm] = useState(5000);
   return (
-    <div className="rounded-3xl border border-mist bg-snow p-8">
+    <div className="rounded-3xl bg-snow p-8">
       <div className="grid gap-6 md:grid-cols-2">
         {([["Weight", t, setT, 1, 100, "t"], ["Distance", km, setKm, 500, 20000, "km"]] as [string, number, (n: number) => void, number, number, string][]).map(([l, v, set, min, max, u]) => (
           <label key={l} className="text-sm font-semibold">{l}: {v.toLocaleString("en-US")} {u}<input type="range" min={min} max={max} step={min} value={v} onChange={(e) => set(+e.target.value)} className="mt-3 w-full accent-flame" /></label>

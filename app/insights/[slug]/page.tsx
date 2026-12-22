@@ -14,8 +14,8 @@ export default async function Post({ params }: { params: Promise<{ slug: string 
   return (<>
     <PageHero variant="poster" title={p.title} text={p.date} img={p.img} trail={[["/insights", "Insights"], [null, "Article"]]} />
     <Section tone="snow">
-      <div className="mx-auto max-w-2xl space-y-6 text-lg leading-relaxed">{p.body.map((t, i) => <p key={i} className={i === 0 ? "border-l-4 border-signal pl-5 font-display text-2xl font-bold leading-snug" : ""}>{t}</p>)}</div>
-      <div className="mx-auto mt-14 grid max-w-2xl gap-4 border-t-2 border-harbor pt-8 sm:grid-cols-2">{more.map((m) => <Link key={m.slug} href={`/insights/${m.slug}`} className="border-2 border-harbor p-4 font-display text-lg font-bold transition hover:bg-signal">{m.title}</Link>)}</div>
+      <div className="mx-auto max-w-2xl space-y-6 text-lg leading-relaxed">{p.body.map((t, i) => <p key={i} className={i === 0 ? " pl-5 font-display text-2xl font-bold leading-snug" : ""}>{t}</p>)}</div>
+      <div className="mx-auto mt-14 grid max-w-2xl gap-4 pt-8 sm:grid-cols-2">{more.map((m) => <Link key={m.slug} href={`/insights/${m.slug}`} className=" p-4 font-display text-lg font-bold transition hover:bg-signal">{m.title}</Link>)}</div>
     </Section>
     <Cta />
   </>);

@@ -31,12 +31,12 @@ export default function Journey() {
       <div className="sticky top-18 flex h-[calc(100svh-4.5rem)] flex-col justify-center overflow-hidden">
         {stops.map((s, i) => <Photo key={s[3]} src={s[3]} alt="" sizes="100vw" className={`!absolute inset-0 transition-opacity duration-700 ${i === active ? "opacity-35" : "opacity-0"}`} />)}
         <div className="wrap relative">
-          <h2 className="text-3xl font-bold md:text-5xl">Follow one shipment</h2>
+          <h2 className="text-3xl font-bold md:text-4xl">Follow one shipment</h2>
           <p className="mt-3 text-sm text-fog/60">Keep scrolling.</p>
           <div className="relative mt-20 h-1 rounded bg-fog/15">
             <div className="h-full rounded bg-signal" style={{ width: `${p * 100}%` }} />
             {stops.map((s, i) => (
-              <span key={s[1]} className={`absolute top-1/2 size-4 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-signal ${p >= i / 3 - 0.01 ? "bg-signal" : "bg-harbor"}`} style={{ left: `${(i / 3) * 100}%` }} />
+              <span key={s[1]} className={`absolute top-1/2 size-4 -translate-x-1/2 -translate-y-1/2 rounded-full ${p >= i / 3 - 0.01 ? "bg-signal" : "bg-harbor"}`} style={{ left: `${(i / 3) * 100}%` }} />
             ))}
             <span className="absolute -top-14 grid size-11 -translate-x-1/2 place-items-center rounded-full bg-fog text-harbor" style={{ left: `${p * 100}%` }}>
               <Icon name={icon} />

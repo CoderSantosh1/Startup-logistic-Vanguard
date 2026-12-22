@@ -29,13 +29,13 @@
 @utility arch { border-radius: 999px 999px .5rem .5rem; }
 
 @layer components {
-  .btn { @apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-md border-2 border-harbor px-6 py-3 text-sm font-bold transition duration-300; }
-  .btn-fill { @apply border-signal bg-signal text-harbor hover:border-harbor hover:bg-harbor hover:text-snow; }
-  .btn-line { @apply bg-transparent text-harbor hover:bg-harbor hover:text-snow; }
-  .btn-light { @apply border-snow bg-transparent text-snow hover:bg-snow hover:text-harbor; }
-  .field { @apply w-full rounded-md border-2 border-mist bg-snow px-4 py-3 text-sm text-harbor placeholder:text-steel/70 focus:border-signal; }
-  .chip { @apply inline-flex items-center gap-2 rounded-sm bg-harbor px-2.5 py-1 text-xs font-bold uppercase tracking-widest text-snow; }
-  .chip-line { @apply inline-flex items-center gap-2 rounded-sm border border-current px-2.5 py-1 text-xs font-bold uppercase tracking-widest; }
+  .btn { @apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-md px-6 py-3 text-sm font-bold transition duration-300; }
+  .btn-fill { @apply bg-signal text-harbor hover:bg-harbor hover:text-snow; }
+  .btn-line { @apply bg-harbor/10 text-harbor hover:bg-harbor hover:text-snow; }
+  .btn-light { @apply bg-snow/20 text-snow hover:bg-snow hover:text-harbor; }
+  .field { @apply w-full rounded-md bg-fog px-4 py-3 text-sm text-harbor placeholder:text-steel/70; }
+  .chip { @apply inline-flex items-center gap-2 rounded-sm bg-harbor px-2.5 py-1 text-xs font-bold  text-snow; }
+  .chip-line { @apply inline-flex items-center gap-2 rounded-sm bg-current/10 px-2.5 py-1 text-xs font-bold ; }
   .corrugated { background-image: repeating-linear-gradient(90deg, rgb(255 255 255 / .06) 0 2px, transparent 2px 16px); }
   .corrugated-dark { background-image: repeating-linear-gradient(90deg, rgb(12 27 42 / .06) 0 2px, transparent 2px 16px); }
   .hazard { background: repeating-linear-gradient(-45deg, var(--color-signal) 0 10px, var(--color-harbor) 10px 20px); }
@@ -124,3 +124,15 @@ a:hover .logo { transform: rotate(-6deg) scale(1.08); }
 .brand-letter { display: inline-block; animation: letter .6s cubic-bezier(.2,.9,.3,1.2) both; transition: translate .25s ease, color .25s ease; }
 .brand-rule { transform-origin: left; animation: line-grow .8s .5s ease both; }
 a:hover .brand-letter { translate: 0 -3px; color: var(--color-flame); }
+
+/* calm the page: no decorative motion or texture */
+.kenburns, .par, .rise, .letter, .hero-zoom, .float, .pulse-dot { animation: none; scale: none; }
+.doors { animation: fade 1s ease both; }
+@keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+.corrugated, .corrugated-dark { background-image: none; }
+
+
+
+/* hero: text lifts in once */
+@keyframes lift { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: none; } }
+.hero-up { animation: lift .9s cubic-bezier(.2,.7,.2,1) both; }

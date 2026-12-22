@@ -1,20 +1,8 @@
 "use client";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 
-export function Reveal({ children, className = "", delay = 0, fx = "up" }: { children: ReactNode; className?: string; delay?: number; fx?: "up" | "left" | "right" | "zoom" | "flip" | "wipe" }) {
-  const ref = useRef<HTMLDivElement>(null);
-  useEffect(() => {
-    const el = ref.current;
-    if (!el) return;
-    if (el.getBoundingClientRect().top < window.innerHeight) return;
-    el.classList.add("js-reveal", "fx-" + fx);
-    const io = new IntersectionObserver(([e]) => {
-      if (e.isIntersecting) { el.classList.add("is-in"); io.disconnect(); }
-    }, { threshold: 0.12 });
-    io.observe(el);
-    return () => io.disconnect();
-  }, [fx]);
-  return <div ref={ref} className={className} style={{ transitionDelay: `${delay}ms` }}>{children}</div>;
+export function Reveal({ children, className = "" }: { children: ReactNode; className?: string; delay?: number; fx?: "up" | "left" | "right" | "zoom" | "flip" | "wipe" }) {
+  return <div className={className}>{children}</div>;
 }
 
 export function CountUp({ value, suffix = "" }: { value: number; suffix?: string }) {

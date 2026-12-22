@@ -33,7 +33,7 @@ export default function Header() {
           <p className="flex gap-6"><a href={`mailto:${brand.email}`} className="hover:text-signal">{brand.email}</a><Link href="/tracking" className="font-bold text-signal">Track a shipment</Link></p>
         </div>
       </div>
-      <div className="relative border-b-2 border-harbor bg-snow">
+      <div className="relative bg-snow shadow-sm">
         <div className="wrap flex h-[4.5rem] items-center justify-between">
           <Link href="/" aria-label={`${brand.name} home`} className="shrink-0"><Brand /></Link>
           <nav aria-label="Main" className="hidden items-center gap-1 lg:flex">
@@ -45,7 +45,7 @@ export default function Header() {
                   {item.label}<svg viewBox="0 0 12 12" className={`size-2.5 transition ${open === item.label ? "rotate-180" : ""}`} aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="2" /></svg>
                 </button>
                 {open === item.label && (
-                  <ul className={`flash absolute left-0 top-full z-10 w-60 border-2 border-harbor bg-snow p-2 shadow-[6px_6px_0_var(--color-signal)] ${item.items!.length > 7 ? "max-h-[70vh] overflow-auto" : ""}`}>
+                  <ul className={`flash absolute left-0 top-full z-10 w-60 bg-snow p-2 shadow-xl ${item.items!.length > 7 ? "max-h-[70vh] overflow-auto" : ""}`}>
                     {item.items!.map(([h, l]) => <li key={h}><Link href={h} className={`block px-3 py-2 text-sm font-semibold hover:bg-fog hover:text-flame ${path === h ? "bg-fog text-flame" : ""}`}>{l}</Link></li>)}
                   </ul>
                 )}
@@ -60,10 +60,10 @@ export default function Header() {
         <div aria-hidden="true" className="absolute inset-x-0 bottom-[-2px] h-[2px] origin-left bg-signal" style={{ transform: `scaleX(${progress})` }} />
       </div>
       {mobile && (
-        <nav aria-label="Mobile" className="flash max-h-[calc(100svh-4.5rem)] overflow-auto border-b-2 border-harbor bg-snow lg:hidden">
+        <nav aria-label="Mobile" className="flash max-h-[calc(100svh-4.5rem)] overflow-auto bg-snow lg:hidden">
           <ul className="wrap py-3">
             {menu.map((item) => (
-              <li key={item.label} className="border-b border-mist">
+              <li key={item.label} className="">
                 {item.href ? <Link href={item.href} className="block py-3 font-bold">{item.label}</Link> : (
                   <details>
                     <summary className="flex cursor-pointer list-none items-center justify-between py-3 font-bold">{item.label}<span aria-hidden="true">+</span></summary>

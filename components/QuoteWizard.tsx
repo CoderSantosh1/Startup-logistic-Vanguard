@@ -12,7 +12,7 @@ export default function QuoteWizard() {
 
   return (
     <div className="grid gap-6 md:grid-cols-[1.3fr_1fr]">
-      <div className="rounded-3xl border border-mist bg-snow p-8">
+      <div className="rounded-3xl bg-snow p-8">
         <div className="mb-8 flex gap-2" aria-hidden="true">{[0, 1, 2].map((i) => <span key={i} className={`h-1.5 flex-1 rounded transition-colors duration-500 ${i <= step ? "bg-signal" : "bg-mist"}`} />)}</div>
         {step < 3 ? (
           <form onSubmit={submit} key={step} className="rise space-y-5">
@@ -38,7 +38,7 @@ export default function QuoteWizard() {
       </div>
       <aside className="rounded-3xl bg-harbor p-8 text-fog">
         <h2 className="text-2xl text-signal">Your manifest</h2>
-        <dl className="mt-6 divide-y divide-dashed divide-fog/20 text-sm">
+        <dl className="mt-6 text-sm">
           {[["From", d.from], ["To", d.to], ["Weight", d.weight && `${d.weight} kg`], ["Mode", d.mode], ["Email", d.email]].map(([k, v]) => (
             <div key={k} className="flex justify-between gap-4 py-3"><dt className="text-fog/60">{k}</dt><dd className="break-all text-right">{v || "Not set"}</dd></div>
           ))}

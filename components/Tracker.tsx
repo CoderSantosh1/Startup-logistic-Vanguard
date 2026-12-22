@@ -1,5 +1,5 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Icon from "./Icon";
 
 const events = [["box", "Picked up", "Mumbai"], ["stamp", "Export cleared", "Nhava Sheva"], ["ship", "On the water", "Arabian Sea"], ["truck", "Out for delivery", "Rotterdam"]];
@@ -7,9 +7,13 @@ const events = [["box", "Picked up", "Mumbai"], ["stamp", "Export cleared", "Nha
 export default function Tracker() {
   const [ref, setRef] = useState("VG-48213");
   const [shown, setShown] = useState<string | null>(null);
+  useEffect(() => {
+    const q = new URLSearchParams(window.location.search).get("ref")?.trim().toUpperCase();
+    if (q) { setRef(q); setShown(q); }
+  }, []);
   const at = shown ? ([...shown].reduce((a, c) => a + c.charCodeAt(0), 0) % 4) : 0;
   return (
-    <div className="rounded-3xl border border-mist bg-snow p-6 md:p-10">
+    <div className="rounded-3xl bg-snow p-6 md:p-10">
       <form className="flex flex-col gap-3 sm:flex-row" onSubmit={(e) => { e.preventDefault(); setShown(ref.trim().toUpperCase()); }}>
         <label className="sr-only" htmlFor="ref">Shipment reference</label>
         <input id="ref" required className="field" value={ref} onChange={(e) => setRef(e.target.value)} />

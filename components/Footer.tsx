@@ -13,12 +13,11 @@ const columns: [string, [string, string][]][] = [
 export default function Footer() {
   return (
     <footer className="bg-harbor text-snow">
-      <div aria-hidden="true" className="hazard h-2" />
-      <div className="relative overflow-hidden border-b border-snow/15">
+      <div className="relative overflow-hidden">
         <div aria-hidden="true" className="corrugated absolute inset-0" />
         <div className="wrap relative flex flex-col items-start justify-between gap-6 py-14 md:flex-row md:items-center">
-          <h2 className="max-w-xl text-4xl font-extrabold md:text-5xl">Ready to move your cargo?</h2>
-          <div className="flex flex-wrap gap-3"><Link href="/quote" className="btn btn-fill">Get a freight quote <Icon name="arrow" className="size-4" /></Link><Link href="/contact" className="btn btn-light">Talk to us</Link></div>
+          <h2 className="max-w-xl text-4xl font-bold md:text-4xl">Get a freight quote</h2>
+          <div className="flex flex-wrap gap-3"><Link href="/quote" className="btn btn-fill">Get a freight quote</Link><Link href="/contact" className="btn btn-light">Talk to us</Link></div>
         </div>
         <div aria-hidden="true" className="absolute bottom-0 left-0 h-1 w-full overflow-hidden"><div className="cross h-full w-20 bg-signal" /></div>
       </div>
@@ -35,7 +34,7 @@ export default function Footer() {
           </nav>
         ))}
       </div>
-      <div className="border-t border-snow/15">
+      <div className="">
         <div className="wrap flex flex-col justify-between gap-2 py-5 text-xs text-snow/60 sm:flex-row">
           <p>© 2026 {brand.name}. Sample content for a demo site.</p>
           <p className="flex gap-5"><Link href="/privacy" className="hover:text-snow">Privacy</Link><Link href="/terms" className="hover:text-snow">Terms</Link></p>

@@ -58,3 +58,10 @@ All photos are CC0 or public domain, found through Openverse.
 | team/strategy-2.jpg | File:Air Force Office of Special Investigations in USAFE-AFAFRICA group photo (9807375).jpg | https://commons.wikimedia.org/wiki/File:Air_Force_Office_of_Special_Investigations_in_USAFE-AFAFRICA_group_photo_(9807375).jpg | Public domain |
 | team/care-2.jpg | File:230130-N-DK722-1030 - U.S. Navy supports Nigerian MOC during OE23.jpg | https://commons.wikimedia.org/wiki/File:230130-N-DK722-1030_-_U.S._Navy_supports_Nigerian_MOC_during_OE23.jpg | Public domain |
 | team/operations-2.jpg | File:Genesee County Community Action Resource Department (GCCARD) partners with USDA to help Flint, MI - TEFAP and CSFP (20161005-FNS-LSC-0749).jpg | https://commons.wikimedia.org/wiki/File:Genesee_County_Community_Action_Resource_Department_(GCCARD)_partners_with_USDA_to_help_Flint,_MI_-_TEFAP_and_CSFP_(20161005-FNS-LSC-0749).jpg | Public domain || logo/logo.gif, logo/logo.png | Original drawing made for this site | - | - |
+
+| journey/loading.jpg | File:A stacker operator maneuvers an intermodal (ISO) container filled with hydrolysate..jpg | https://commons.wikimedia.org/wiki/File:A_stacker_operator_maneuvers_an_intermodal_(ISO)_container_filled_with_hydrolysate..jpg | Public domain |
+| journey/customs.jpg | File:CBP Port of Entry Inspection Station (5764596479).jpg | https://commons.wikimedia.org/wiki/File:CBP_Port_of_Entry_Inspection_Station_(5764596479).jpg | Public domain |
+| journey/road.jpg | File:Heavy load truck along Mai-Mahiu road.jpg | https://commons.wikimedia.org/wiki/File:Heavy_load_truck_along_Mai-Mahiu_road.jpg | CC0 |
+| journey/delivered.jpg | File:Meals To You - PepsiCo - Qual Pac Food Box Team (20200813-FNS-LSC-1222).jpg | https://commons.wikimedia.org/wiki/File:Meals_To_You_-_PepsiCo_-_Qual_Pac_Food_Box_Team_(20200813-FNS-LSC-1222).jpg | Public domain |
+videos/hero-ship.webm: "Cargo ship Telmo departs the Port of Cork, Ireland" by FILMING CORK, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), trimmed to a short silent clip.
+https://commons.wikimedia.org/wiki/File:Cargo_ship_Telmo_departs_the_Port_of_Cork,_Ireland.webm

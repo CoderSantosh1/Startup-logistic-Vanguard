@@ -9,7 +9,7 @@ export default function Quote() {
     <Section tone="snow">
       <div className="grid gap-10 lg:grid-cols-[1.4fr_1fr]">
         <QuoteWizard />
-        <Photo src="quote/calculator" alt="Calculator and papers on a desk" className="hidden aspect-[3/4] border-2 border-harbor lg:block" img="kenburns" />
+        <Photo src="quote/calculator" alt="Calculator and papers on a desk" className="hidden aspect-[3/4] lg:block" img="kenburns" />
       </div>
     </Section>
   </>);

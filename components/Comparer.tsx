@@ -13,13 +13,13 @@ export default function Comparer() {
   const [urgency, setUrgency] = useState(30);
   const pick = urgency < 34 ? 0 : urgency < 68 ? 1 : 2;
   return (
-    <div className="rounded-3xl border border-mist bg-snow p-6 md:p-10">
+    <div className="rounded-3xl bg-snow p-6 md:p-10">
       <label htmlFor="urgency" className="font-semibold">How urgent is it?</label>
       <input id="urgency" type="range" min="0" max="100" value={urgency} onChange={(e) => setUrgency(+e.target.value)} className="mt-4 w-full accent-flame" />
       <div className="flex justify-between text-xs text-steel"><span>Can wait</span><span>Needed yesterday</span></div>
       <div className="mt-8 grid gap-4 md:grid-cols-3">
         {modes.map((m, i) => (
-          <div key={m.name} className={`rounded-2xl border p-5 transition duration-500 ${i === pick ? "border-signal bg-signal/10 md:-translate-y-2" : "border-mist opacity-60"}`}>
+          <div key={m.name} className={`rounded-2xl border p-5 transition duration-500 ${i === pick ? " bg-signal/10 md:-translate-y-2" : " opacity-60"}`}>
             <div className="flex items-center gap-3"><Icon name={m.icon} /><h3 className="text-xl font-bold">{m.name}</h3></div>
             {([["Speed", m.speed], ["Cost", m.cost], ["CO₂", m.co2]] as [string, number][]).map(([k, v]) => (
               <div key={k} className="mt-3 flex items-center gap-3 text-xs">

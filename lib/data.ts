@@ -11,7 +11,7 @@ export const services = [
   { slug: "ocean-freight", name: "Ocean freight", line: "Full and shared containers on the main trade lanes.", days: "18–35 days", icon: "ship", img: "services/ocean-freight", img2: "services/ocean-freight-2",
     steps: ["Book space", "Load at origin", "Sail and track", "Clear and deliver"],
     specs: [["Load types", "FCL, LCL, reefer"], ["Best for", "Heavy, planned volume"], ["Cut-off", "5 days before sailing"]] },
-  { slug: "air-freight", name: "Air freight", line: "Time-critical cargo, airport to airport or door to door.", days: "2–6 days", icon: "plane", img: "services/air-freight", img2: "services/air-freight-2",
+  { slug: "air-freight", name: "Air freight", line: "Time-critical cargo, airport to airport or door to door.", days: "2–6 days", icon: "plane", img: "services/air-freight-2", img2: "insights/choosing-ocean-or-air",
     steps: ["Quote", "Pick up", "Fly", "Last mile"],
     specs: [["Load types", "General, pharma, dangerous goods"], ["Best for", "Urgent, high value"], ["Cut-off", "Same day"]] },
   { slug: "road-transport", name: "Road transport", line: "Cross-border trucking with live position updates.", days: "1–8 days", icon: "truck", img: "services/road-transport", img2: "services/road-transport-2",
@@ -133,4 +133,4 @@ export const menu: MenuItem[] = [
 ];
 
 // Photos used in the sliding photo rails.
-export const railImgs = ["services/ocean-freight", "services/air-freight", "services/rail-freight", "services/road-transport", "services/warehousing", "services/fulfilment", "services/customs", "home/port"];
+export const railImgs = ["services/ocean-freight", "services/air-freight-2", "services/rail-freight", "services/road-transport", "services/warehousing", "services/fulfilment", "services/customs", "home/port"];
